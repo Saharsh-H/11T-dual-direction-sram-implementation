@@ -1,0 +1,8 @@
+; 22c_mae_export.il - read-only on the cell: export the Detail view of a Maestro history to a CSV (env MAE_CELL, MAE_HIST, MAE_CSV)
+let((sess)
+  sess = maeOpenSetup("sram11t" getShellEnvVar("MAE_CELL") "maestro" ?mode "r")
+  printf("MAE: openResults=%L\n" maeOpenResults(?history getShellEnvVar("MAE_HIST")))
+  printf("MAE: export=%L\n" maeExportOutputView(?fileName getShellEnvVar("MAE_CSV") ?view "Detail" ?historyName getShellEnvVar("MAE_HIST")))
+  maeCloseResults()
+  maeCloseSession())
+exit()

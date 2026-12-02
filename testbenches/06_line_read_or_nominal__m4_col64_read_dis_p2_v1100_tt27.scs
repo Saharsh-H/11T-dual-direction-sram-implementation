@@ -1,0 +1,279 @@
+// bench m4_col64_read_dis_p2_v1100_tt27   VDD=1.1 V  section=tt  T=27 C
+// cell11t from sch.oa md5 879043b113913b4aca5b037025c87889
+simulator lang=spectre
+include "<PDK_DIR>/models/spectre/gpdk045.scs" section=tt
+include "<PROJ_ROOT>/netlist/00_cell11t.scs"
+V_VDD (VDD 0) vsource dc=1.1 type=dc
+V_PRE (PRE 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 1.1 2.309786e-09 1.1 2.329786e-09 0 2.424650e-09 0 2.444650e-09 1.1 3.244436e-09 1.1 3.264436e-09 0 3.359299e-09 0 3.379299e-09 1.1 4.179085e-09 1.1 4.199085e-09 0 4.293949e-09 0 4.313949e-09 1.1 5.113735e-09 1.1 5.133735e-09 0 5.228599e-09 0 5.248599e-09 1.1 6.048385e-09 1.1 6.068385e-09 0 6.163248e-09 0 6.183248e-09 1.1 ]
+V_WL0 (WL0 0) vsource type=pwl wave=[ 0.000000e+00 0 2.000000e-09 0 2.020000e-09 1.1 2.309786e-09 1.1 2.329786e-09 0 2.934650e-09 0 2.954650e-09 1.1 3.244436e-09 1.1 3.264436e-09 0 3.869299e-09 0 3.889299e-09 1.1 4.179085e-09 1.1 4.199085e-09 0 4.803949e-09 0 4.823949e-09 1.1 5.113735e-09 1.1 5.133735e-09 0 5.738599e-09 0 5.758599e-09 1.1 6.048385e-09 1.1 6.068385e-09 0 ]
+Xx0 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 WL0 0 x0_Q x0_QB) cell11t
+Xx1 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x1_Q x1_QB) cell11t
+Xx2 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x2_Q x2_QB) cell11t
+Xx3 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x3_Q x3_QB) cell11t
+Xx4 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x4_Q x4_QB) cell11t
+Xx5 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x5_Q x5_QB) cell11t
+Xx6 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x6_Q x6_QB) cell11t
+Xx7 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x7_Q x7_QB) cell11t
+Xx8 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x8_Q x8_QB) cell11t
+Xx9 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x9_Q x9_QB) cell11t
+Xx10 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x10_Q x10_QB) cell11t
+Xx11 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x11_Q x11_QB) cell11t
+Xx12 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x12_Q x12_QB) cell11t
+Xx13 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x13_Q x13_QB) cell11t
+Xx14 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x14_Q x14_QB) cell11t
+Xx15 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x15_Q x15_QB) cell11t
+Xx16 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x16_Q x16_QB) cell11t
+Xx17 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x17_Q x17_QB) cell11t
+Xx18 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x18_Q x18_QB) cell11t
+Xx19 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x19_Q x19_QB) cell11t
+Xx20 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x20_Q x20_QB) cell11t
+Xx21 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x21_Q x21_QB) cell11t
+Xx22 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x22_Q x22_QB) cell11t
+Xx23 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x23_Q x23_QB) cell11t
+Xx24 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x24_Q x24_QB) cell11t
+Xx25 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x25_Q x25_QB) cell11t
+Xx26 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x26_Q x26_QB) cell11t
+Xx27 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x27_Q x27_QB) cell11t
+Xx28 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x28_Q x28_QB) cell11t
+Xx29 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x29_Q x29_QB) cell11t
+Xx30 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x30_Q x30_QB) cell11t
+Xx31 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x31_Q x31_QB) cell11t
+Xx32 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x32_Q x32_QB) cell11t
+Xx33 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x33_Q x33_QB) cell11t
+Xx34 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x34_Q x34_QB) cell11t
+Xx35 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x35_Q x35_QB) cell11t
+Xx36 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x36_Q x36_QB) cell11t
+Xx37 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x37_Q x37_QB) cell11t
+Xx38 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x38_Q x38_QB) cell11t
+Xx39 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x39_Q x39_QB) cell11t
+Xx40 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x40_Q x40_QB) cell11t
+Xx41 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x41_Q x41_QB) cell11t
+Xx42 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x42_Q x42_QB) cell11t
+Xx43 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x43_Q x43_QB) cell11t
+Xx44 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x44_Q x44_QB) cell11t
+Xx45 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x45_Q x45_QB) cell11t
+Xx46 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x46_Q x46_QB) cell11t
+Xx47 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x47_Q x47_QB) cell11t
+Xx48 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x48_Q x48_QB) cell11t
+Xx49 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x49_Q x49_QB) cell11t
+Xx50 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x50_Q x50_QB) cell11t
+Xx51 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x51_Q x51_QB) cell11t
+Xx52 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x52_Q x52_QB) cell11t
+Xx53 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x53_Q x53_QB) cell11t
+Xx54 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x54_Q x54_QB) cell11t
+Xx55 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x55_Q x55_QB) cell11t
+Xx56 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x56_Q x56_QB) cell11t
+Xx57 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x57_Q x57_QB) cell11t
+Xx58 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x58_Q x58_QB) cell11t
+Xx59 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x59_Q x59_QB) cell11t
+Xx60 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x60_Q x60_QB) cell11t
+Xx61 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x61_Q x61_QB) cell11t
+Xx62 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x62_Q x62_QB) cell11t
+Xx63 (VDD 0 VDD VDD VDD VDD L VDD 0 0 0 0 0 0 x63_Q x63_QB) cell11t
+MPP_L (L PRE VDD VDD) g45p1svt w=480n l=45n nf=1 as=67.2f ad=67.2f ps=1.24u pd=1.24u sa=140n sb=140n sd=160n
+C_L (L 0) capacitor c=6e-15
+MPS_L (L_s L VDD VDD) g45p1svt w=240n l=45n nf=1 as=33.6f ad=33.6f ps=760n pd=760n sa=140n sb=140n sd=160n
+MNS_L (L_s L 0 0) g45n1svt w=120n l=45n nf=1 as=16.8f ad=16.8f ps=520n pd=520n sa=140n sb=140n sd=160n
+C_L_s (L_s 0) capacitor c=2f
+simulatorOptions options temp=27 tnom=27 gmin=1e-12 reltol=1e-3 vabstol=1e-6 iabstol=1e-12
+nodeset x0_Q=1.1 x0_QB=0 \
+    x1_Q=0 x1_QB=1.1 \
+    x2_Q=0 x2_QB=1.1 \
+    x3_Q=0 x3_QB=1.1 \
+    x4_Q=0 x4_QB=1.1 \
+    x5_Q=0 x5_QB=1.1 \
+    x6_Q=0 x6_QB=1.1 \
+    x7_Q=0 x7_QB=1.1 \
+    x8_Q=0 x8_QB=1.1 \
+    x9_Q=0 x9_QB=1.1 \
+    x10_Q=0 x10_QB=1.1 \
+    x11_Q=0 x11_QB=1.1 \
+    x12_Q=0 x12_QB=1.1 \
+    x13_Q=0 x13_QB=1.1 \
+    x14_Q=0 x14_QB=1.1 \
+    x15_Q=0 x15_QB=1.1 \
+    x16_Q=0 x16_QB=1.1 \
+    x17_Q=0 x17_QB=1.1 \
+    x18_Q=0 x18_QB=1.1 \
+    x19_Q=0 x19_QB=1.1 \
+    x20_Q=0 x20_QB=1.1 \
+    x21_Q=0 x21_QB=1.1 \
+    x22_Q=0 x22_QB=1.1 \
+    x23_Q=0 x23_QB=1.1 \
+    x24_Q=0 x24_QB=1.1 \
+    x25_Q=0 x25_QB=1.1 \
+    x26_Q=0 x26_QB=1.1 \
+    x27_Q=0 x27_QB=1.1 \
+    x28_Q=0 x28_QB=1.1 \
+    x29_Q=0 x29_QB=1.1 \
+    x30_Q=0 x30_QB=1.1 \
+    x31_Q=0 x31_QB=1.1 \
+    x32_Q=0 x32_QB=1.1 \
+    x33_Q=0 x33_QB=1.1 \
+    x34_Q=0 x34_QB=1.1 \
+    x35_Q=0 x35_QB=1.1 \
+    x36_Q=0 x36_QB=1.1 \
+    x37_Q=0 x37_QB=1.1 \
+    x38_Q=0 x38_QB=1.1 \
+    x39_Q=0 x39_QB=1.1 \
+    x40_Q=0 x40_QB=1.1 \
+    x41_Q=0 x41_QB=1.1 \
+    x42_Q=0 x42_QB=1.1 \
+    x43_Q=0 x43_QB=1.1 \
+    x44_Q=0 x44_QB=1.1 \
+    x45_Q=0 x45_QB=1.1 \
+    x46_Q=0 x46_QB=1.1 \
+    x47_Q=0 x47_QB=1.1 \
+    x48_Q=0 x48_QB=1.1 \
+    x49_Q=0 x49_QB=1.1 \
+    x50_Q=0 x50_QB=1.1 \
+    x51_Q=0 x51_QB=1.1 \
+    x52_Q=0 x52_QB=1.1 \
+    x53_Q=0 x53_QB=1.1 \
+    x54_Q=0 x54_QB=1.1 \
+    x55_Q=0 x55_QB=1.1 \
+    x56_Q=0 x56_QB=1.1 \
+    x57_Q=0 x57_QB=1.1 \
+    x58_Q=0 x58_QB=1.1 \
+    x59_Q=0 x59_QB=1.1 \
+    x60_Q=0 x60_QB=1.1 \
+    x61_Q=0 x61_QB=1.1 \
+    x62_Q=0 x62_QB=1.1 \
+    x63_Q=0 x63_QB=1.1
+tran tran stop=6.873248e-09 maxstep=1.000000e-11 errpreset=conservative
+save L \
+    L_s \
+    PRE \
+    V_VDD:p \
+    V_PRE:p \
+    WL0 \
+    V_WL0:p \
+    x0_Q \
+    x0_QB \
+    x1_Q \
+    x1_QB \
+    x2_Q \
+    x2_QB \
+    x3_Q \
+    x3_QB \
+    x4_Q \
+    x4_QB \
+    x5_Q \
+    x5_QB \
+    x6_Q \
+    x6_QB \
+    x7_Q \
+    x7_QB \
+    x8_Q \
+    x8_QB \
+    x9_Q \
+    x9_QB \
+    x10_Q \
+    x10_QB \
+    x11_Q \
+    x11_QB \
+    x12_Q \
+    x12_QB \
+    x13_Q \
+    x13_QB \
+    x14_Q \
+    x14_QB \
+    x15_Q \
+    x15_QB \
+    x16_Q \
+    x16_QB \
+    x17_Q \
+    x17_QB \
+    x18_Q \
+    x18_QB \
+    x19_Q \
+    x19_QB \
+    x20_Q \
+    x20_QB \
+    x21_Q \
+    x21_QB \
+    x22_Q \
+    x22_QB \
+    x23_Q \
+    x23_QB \
+    x24_Q \
+    x24_QB \
+    x25_Q \
+    x25_QB \
+    x26_Q \
+    x26_QB \
+    x27_Q \
+    x27_QB \
+    x28_Q \
+    x28_QB \
+    x29_Q \
+    x29_QB \
+    x30_Q \
+    x30_QB \
+    x31_Q \
+    x31_QB \
+    x32_Q \
+    x32_QB \
+    x33_Q \
+    x33_QB \
+    x34_Q \
+    x34_QB \
+    x35_Q \
+    x35_QB \
+    x36_Q \
+    x36_QB \
+    x37_Q \
+    x37_QB \
+    x38_Q \
+    x38_QB \
+    x39_Q \
+    x39_QB \
+    x40_Q \
+    x40_QB \
+    x41_Q \
+    x41_QB \
+    x42_Q \
+    x42_QB \
+    x43_Q \
+    x43_QB \
+    x44_Q \
+    x44_QB \
+    x45_Q \
+    x45_QB \
+    x46_Q \
+    x46_QB \
+    x47_Q \
+    x47_QB \
+    x48_Q \
+    x48_QB \
+    x49_Q \
+    x49_QB \
+    x50_Q \
+    x50_QB \
+    x51_Q \
+    x51_QB \
+    x52_Q \
+    x52_QB \
+    x53_Q \
+    x53_QB \
+    x54_Q \
+    x54_QB \
+    x55_Q \
+    x55_QB \
+    x56_Q \
+    x56_QB \
+    x57_Q \
+    x57_QB \
+    x58_Q \
+    x58_QB \
+    x59_Q \
+    x59_QB \
+    x60_Q \
+    x60_QB \
+    x61_Q \
+    x61_QB \
+    x62_Q \
+    x62_QB \
+    x63_Q \
+    x63_QB
+saveOptions options save=selected

@@ -1,0 +1,79 @@
+// Point Netlist Generated on: Nov 17 12:05:41 2026
+// Generated for: spectre
+// Design Netlist Generated on: Nov 17 12:02:14 2026
+// Design library name: sram11t
+// Design cell name: 11t_cell_tb_wr
+// Design view name: schematic
+simulator lang=spectre
+include "ade_e.scs"
+global 0
+parameters temperature=27
+include "<PDK_DIR>/gpdk045/../models/spectre/gpdk045.scs" section=tt
+
+// Library name: sram11t
+// Cell name: 11t_cell
+// View name: schematic
+subckt sram11t_11t_cell_schematic GND HBL HBLB HRBL HRWL HWWLL HWWLR Q QB \
+        VBL VBLB VDD VRBL VRWL VWWLL VWWLR
+    P2 (QB Q VDD VDD) g45p1svt w=(120n) l=45n nf=1 as=16.8f ad=16.8f \
+        ps=520n pd=520n nrd=1.16667 nrs=1.16667 sa=140n sb=140n sd=160n \
+        sca=226.00151 scb=0.11734 scc=0.02767 m=(1)
+    P1 (Q QB VDD VDD) g45p1svt w=(120n) l=45n nf=1 as=16.8f ad=16.8f \
+        ps=520n pd=520n nrd=1.16667 nrs=1.16667 sa=140n sb=140n sd=160n \
+        sca=226.00151 scb=0.11734 scc=0.02767 m=(1)
+    N7 (HBL VWWLL Q GND) g45n1svt w=(120n) l=45n nf=1 as=16.8f ad=16.8f \
+        ps=520n pd=520n nrd=1.16667 nrs=1.16667 sa=140n sb=140n sd=160n \
+        sca=226.00151 scb=0.11734 scc=0.02767 m=(1)
+    N8 (HBLB VWWLR QB GND) g45n1svt w=(120n) l=45n nf=1 as=16.8f ad=16.8f \
+        ps=520n pd=520n nrd=1.16667 nrs=1.16667 sa=140n sb=140n sd=160n \
+        sca=226.00151 scb=0.11734 scc=0.02767 m=(1)
+    N11 (HRBL VRWL X GND) g45n1svt w=(120n) l=45n nf=1 as=16.8f ad=16.8f \
+        ps=520n pd=520n nrd=1.16667 nrs=1.16667 sa=140n sb=140n sd=160n \
+        sca=226.00151 scb=0.11734 scc=0.02767 m=(1)
+    N10 (VRBL HRWL X GND) g45n1svt w=(120n) l=45n nf=1 as=16.8f ad=16.8f \
+        ps=520n pd=520n nrd=1.16667 nrs=1.16667 sa=140n sb=140n sd=160n \
+        sca=226.00151 scb=0.11734 scc=0.02767 m=(1)
+    N6 (VBLB HWWLR QB GND) g45n1svt w=(120n) l=45n nf=1 as=16.8f ad=16.8f \
+        ps=520n pd=520n nrd=1.16667 nrs=1.16667 sa=140n sb=140n sd=160n \
+        sca=226.00151 scb=0.11734 scc=0.02767 m=(1)
+    N5 (VBL HWWLL Q GND) g45n1svt w=(120n) l=45n nf=1 as=16.8f ad=16.8f \
+        ps=520n pd=520n nrd=1.16667 nrs=1.16667 sa=140n sb=140n sd=160n \
+        sca=226.00151 scb=0.11734 scc=0.02767 m=(1)
+    N9 (X Q GND GND) g45n1svt w=(120n) l=45n nf=1 as=16.8f ad=16.8f \
+        ps=520n pd=520n nrd=1.16667 nrs=1.16667 sa=140n sb=140n sd=160n \
+        sca=226.00151 scb=0.11734 scc=0.02767 m=(1)
+    N4 (QB Q GND GND) g45n1svt w=(240n) l=45n nf=1 as=33.6f ad=33.6f \
+        ps=760n pd=760n nrd=583.333m nrs=583.333m sa=140n sb=140n sd=160n \
+        sca=151.92744 scb=0.10471 scc=0.01874 m=(1)
+    N3 (Q QB GND GND) g45n1svt w=(240n) l=45n nf=1 as=33.6f ad=33.6f \
+        ps=760n pd=760n nrd=583.333m nrs=583.333m sa=140n sb=140n sd=160n \
+        sca=151.92744 scb=0.10471 scc=0.01874 m=(1)
+ends sram11t_11t_cell_schematic
+// End of subcircuit definition.
+
+// Library name: sram11t
+// Cell name: 11t_cell_tb_wr
+// View name: schematic
+I0 (0 VDD VDD VDD 0 HWWL HWWL Q QB VBL VBLB VDD VDD 0 0 0) \
+        sram11t_11t_cell_schematic
+V0 (VDD 0) vsource dc=1.1 type=dc
+V3 (HWWL 0) vsource type=pulse val0=0 val1=1.1 period=3n delay=1n rise=20p \
+        fall=20p width=1n
+V2 (VBLB 0) vsource type=pulse val0=1.1 val1=0 period=6n delay=500.0p \
+        rise=20p fall=20p width=3n
+V1 (VBL 0) vsource type=pulse val0=0 val1=1.1 period=6n delay=500.0p \
+        rise=20p fall=20p width=3n
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
+    maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+    checklimitdest=psf 
+tran tran stop=10n write="spectre.ic" writefinal="spectre.fc" \
+    annotate=status maxiters=5 
+finalTimeOP info what=oppoint where=rawfile
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+saveOptions options save=allpub

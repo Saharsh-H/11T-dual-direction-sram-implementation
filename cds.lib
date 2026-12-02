@@ -1,0 +1,6 @@
+-- Library definitions of the 11T SRAM project. Paths come from the environment (see setup.csh / setup.sh):
+--   PDK_DIR  = folder of the GPDK045 kit (default model_files/);  CDSHOME = Cadence IC install, set by the Cadence setup file
+DEFINE sram11t ./cadlib/sram11t
+DEFINE gpdk045 $PDK_DIR/gpdk045
+DEFINE analogLib $CDSHOME/tools/dfII/etc/cdslib/artist/analogLib
+DEFINE basic $CDSHOME/tools/dfII/etc/cdslib/basic

@@ -1,0 +1,6 @@
+# Python packages for scripts/. Needs Python 3.7 or newer (the scripts use subprocess.run(capture_output=...)).
+# Only matplotlib is third-party, and only for the figures (scripts 01_cell_ops_plot, 03, 07, 09). The Spectre benches
+# (e.g. 02, 04, 05, 06, 08) need nothing but the standard library. numpy is installed by matplotlib; the scripts do not import it.
+# The shipped figures were made with Python 3.14.7, matplotlib 3.11.2, numpy 2.5.4. Those exact versions are not required:
+# the plot script 01_cell_ops_plot.py was also run with matplotlib 3.10.9 on Python 3.11. Pin them only if you want pixel-identical images.
+matplotlib>=3.5

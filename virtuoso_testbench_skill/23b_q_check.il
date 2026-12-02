@@ -1,0 +1,7 @@
+; 23b_q_check.il - read-only: Q of the listed nets at the end of the run (env PSFDIR, QNETS as space separated paths)
+openResults(getShellEnvVar("PSFDIR"))
+selectResults('tran)
+foreach(n parseString(getShellEnvVar("QNETS") " ")
+  w = v(n ?result "tran")
+  printf("QCHK: %s min=%g max=%g final=%g\n" n ymin(w) ymax(w) value(w 6.8e-9)))
+exit()

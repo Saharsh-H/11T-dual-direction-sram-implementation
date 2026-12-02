@@ -1,0 +1,54 @@
+// bench tcam_col_vu750   VDD=1.1 V  section=tt  T=27 C
+// cell11t from sch.oa md5 879043b113913b4aca5b037025c87889
+simulator lang=spectre
+include "<PDK_DIR>/models/spectre/gpdk045.scs" section=tt
+include "<PROJ_ROOT>/netlist/00_cell11t.scs"
+V_VDD (VDD 0) vsource dc=1.1 type=dc
+V_PRE (PRE 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 1.1 4.000000e-09 1.1 4.020000e-09 0 5.000000e-09 0 5.020000e-09 1.1 ]
+V_S1 (S1 0) vsource type=pwl wave=[ 0.000000e+00 0 1.500000e-09 0 1.520000e-09 0.75 3.000000e-09 0.75 3.020000e-09 0 ]
+V_S0 (S0 0) vsource type=pwl wave=[ 0.000000e+00 0 5.500000e-09 0 5.520000e-09 1.1 7.000000e-09 1.1 7.020000e-09 0 ]
+MPP_TLa0 (TLa0 PRE VDD VDD) g45p1svt w=480n l=45n nf=1 as=67.2f ad=67.2f ps=1.24u pd=1.24u sa=140n sb=140n sd=160n
+C_TLa0 (TLa0 0) capacitor c=6e-15
+MPS_TLa0 (TLa0_s TLa0 VDD VDD) g45p1svt w=240n l=45n nf=1 as=33.6f ad=33.6f ps=760n pd=760n sa=140n sb=140n sd=160n
+MNS_TLa0 (TLa0_s TLa0 0 0) g45n1svt w=120n l=45n nf=1 as=16.8f ad=16.8f ps=520n pd=520n sa=140n sb=140n sd=160n
+C_TLa0_s (TLa0_s 0) capacitor c=2f
+MPP_TLb0 (TLb0 PRE VDD VDD) g45p1svt w=480n l=45n nf=1 as=67.2f ad=67.2f ps=1.24u pd=1.24u sa=140n sb=140n sd=160n
+C_TLb0 (TLb0 0) capacitor c=6e-15
+MPS_TLb0 (TLb0_s TLb0 VDD VDD) g45p1svt w=240n l=45n nf=1 as=33.6f ad=33.6f ps=760n pd=760n sa=140n sb=140n sd=160n
+MNS_TLb0 (TLb0_s TLb0 0 0) g45n1svt w=120n l=45n nf=1 as=16.8f ad=16.8f ps=520n pd=520n sa=140n sb=140n sd=160n
+C_TLb0_s (TLb0_s 0) capacitor c=2f
+Xp0c1 (VDD 0 TLa0 VDD VDD VDD TLb0 VDD S1 0 0 0 0 0 p0c1_Q p0c1_QB) cell11t
+Xp0c2 (VDD 0 TLa0 VDD VDD VDD TLb0 VDD 0 0 0 0 S0 0 p0c2_Q p0c2_QB) cell11t
+MPP_TLa1 (TLa1 PRE VDD VDD) g45p1svt w=480n l=45n nf=1 as=67.2f ad=67.2f ps=1.24u pd=1.24u sa=140n sb=140n sd=160n
+C_TLa1 (TLa1 0) capacitor c=6e-15
+MPS_TLa1 (TLa1_s TLa1 VDD VDD) g45p1svt w=240n l=45n nf=1 as=33.6f ad=33.6f ps=760n pd=760n sa=140n sb=140n sd=160n
+MNS_TLa1 (TLa1_s TLa1 0 0) g45n1svt w=120n l=45n nf=1 as=16.8f ad=16.8f ps=520n pd=520n sa=140n sb=140n sd=160n
+C_TLa1_s (TLa1_s 0) capacitor c=2f
+MPP_TLb1 (TLb1 PRE VDD VDD) g45p1svt w=480n l=45n nf=1 as=67.2f ad=67.2f ps=1.24u pd=1.24u sa=140n sb=140n sd=160n
+C_TLb1 (TLb1 0) capacitor c=6e-15
+MPS_TLb1 (TLb1_s TLb1 VDD VDD) g45p1svt w=240n l=45n nf=1 as=33.6f ad=33.6f ps=760n pd=760n sa=140n sb=140n sd=160n
+MNS_TLb1 (TLb1_s TLb1 0 0) g45n1svt w=120n l=45n nf=1 as=16.8f ad=16.8f ps=520n pd=520n sa=140n sb=140n sd=160n
+C_TLb1_s (TLb1_s 0) capacitor c=2f
+Xp1c1 (VDD 0 TLa1 VDD VDD VDD TLb1 VDD S1 0 0 0 0 0 p1c1_Q p1c1_QB) cell11t
+Xp1c2 (VDD 0 TLa1 VDD VDD VDD TLb1 VDD 0 0 0 0 S0 0 p1c2_Q p1c2_QB) cell11t
+MPP_TLa2 (TLa2 PRE VDD VDD) g45p1svt w=480n l=45n nf=1 as=67.2f ad=67.2f ps=1.24u pd=1.24u sa=140n sb=140n sd=160n
+C_TLa2 (TLa2 0) capacitor c=6e-15
+MPS_TLa2 (TLa2_s TLa2 VDD VDD) g45p1svt w=240n l=45n nf=1 as=33.6f ad=33.6f ps=760n pd=760n sa=140n sb=140n sd=160n
+MNS_TLa2 (TLa2_s TLa2 0 0) g45n1svt w=120n l=45n nf=1 as=16.8f ad=16.8f ps=520n pd=520n sa=140n sb=140n sd=160n
+C_TLa2_s (TLa2_s 0) capacitor c=2f
+MPP_TLb2 (TLb2 PRE VDD VDD) g45p1svt w=480n l=45n nf=1 as=67.2f ad=67.2f ps=1.24u pd=1.24u sa=140n sb=140n sd=160n
+C_TLb2 (TLb2 0) capacitor c=6e-15
+MPS_TLb2 (TLb2_s TLb2 VDD VDD) g45p1svt w=240n l=45n nf=1 as=33.6f ad=33.6f ps=760n pd=760n sa=140n sb=140n sd=160n
+MNS_TLb2 (TLb2_s TLb2 0 0) g45n1svt w=120n l=45n nf=1 as=16.8f ad=16.8f ps=520n pd=520n sa=140n sb=140n sd=160n
+C_TLb2_s (TLb2_s 0) capacitor c=2f
+Xp2c1 (VDD 0 TLa2 VDD VDD VDD TLb2 VDD S1 0 0 0 0 0 p2c1_Q p2c1_QB) cell11t
+Xp2c2 (VDD 0 TLa2 VDD VDD VDD TLb2 VDD 0 0 0 0 S0 0 p2c2_Q p2c2_QB) cell11t
+simulatorOptions options temp=27 tnom=27 gmin=1e-12 reltol=1e-3 vabstol=1e-6 iabstol=1e-12
+nodeset p0c1_Q=0 p0c1_QB=1.1 \
+    p0c2_Q=0 p0c2_QB=1.1 \
+    p1c1_Q=1.1 p1c1_QB=0 \
+    p1c2_Q=1.1 p1c2_QB=0 \
+    p2c1_Q=0 p2c1_QB=1.1 \
+    p2c2_Q=0 p2c2_QB=1.1
+tran tran stop=7.500000e-09 maxstep=1.000000e-11 errpreset=conservative
+saveOptions options save=allpub

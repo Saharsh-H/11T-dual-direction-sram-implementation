@@ -1,0 +1,633 @@
+// bench mc_col64_m1000_27_s0   VDD=1.1 V  section=mc  T=27 C
+// cell11t from sch.oa md5 879043b113913b4aca5b037025c87889
+simulator lang=spectre
+include "<PDK_DIR>/models/spectre/gpdk045.scs" section=mc
+include "<PROJ_ROOT>/netlist/00_cell11t.scs"
+V_VDD (VDD 0) vsource dc=1.1 type=dc
+V_PRE (PRE 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 1.1 4.200000e-09 1.1 4.220000e-09 0 ]
+V_SL1 (SL1 0) vsource type=pwl wave=[ 0.000000e+00 0 1.500000e-09 0 1.520000e-09 0.75 4.000000e-09 0.75 4.020000e-09 0 ]
+MPP_LaA (LaA PRE VDD VDD) g45p1svt w=480n l=45n nf=1 as=67.2f ad=67.2f ps=1.24u pd=1.24u sa=140n sb=140n sd=160n
+C_LaA (LaA 0) capacitor c=6e-15
+MPS_LaA (LaA_s LaA VDD VDD) g45p1svt w=240n l=45n nf=1 as=33.6f ad=33.6f ps=760n pd=760n sa=140n sb=140n sd=160n
+MNS_LaA (LaA_s LaA 0 0) g45n1svt w=120n l=45n nf=1 as=16.8f ad=16.8f ps=520n pd=520n sa=140n sb=140n sd=160n
+C_LaA_s (LaA_s 0) capacitor c=2f
+MPP_LbA (LbA PRE VDD VDD) g45p1svt w=480n l=45n nf=1 as=67.2f ad=67.2f ps=1.24u pd=1.24u sa=140n sb=140n sd=160n
+C_LbA (LbA 0) capacitor c=6e-15
+MPS_LbA (LbA_s LbA VDD VDD) g45p1svt w=240n l=45n nf=1 as=33.6f ad=33.6f ps=760n pd=760n sa=140n sb=140n sd=160n
+MNS_LbA (LbA_s LbA 0 0) g45n1svt w=120n l=45n nf=1 as=16.8f ad=16.8f ps=520n pd=520n sa=140n sb=140n sd=160n
+C_LbA_s (LbA_s 0) capacitor c=2f
+XA0 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A0_Q A0_QB) cell11t
+XA1 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A1_Q A1_QB) cell11t
+XA2 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A2_Q A2_QB) cell11t
+XA3 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A3_Q A3_QB) cell11t
+XA4 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A4_Q A4_QB) cell11t
+XA5 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A5_Q A5_QB) cell11t
+XA6 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A6_Q A6_QB) cell11t
+XA7 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A7_Q A7_QB) cell11t
+XA8 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A8_Q A8_QB) cell11t
+XA9 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A9_Q A9_QB) cell11t
+XA10 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A10_Q A10_QB) cell11t
+XA11 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A11_Q A11_QB) cell11t
+XA12 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A12_Q A12_QB) cell11t
+XA13 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A13_Q A13_QB) cell11t
+XA14 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A14_Q A14_QB) cell11t
+XA15 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A15_Q A15_QB) cell11t
+XA16 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A16_Q A16_QB) cell11t
+XA17 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A17_Q A17_QB) cell11t
+XA18 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A18_Q A18_QB) cell11t
+XA19 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A19_Q A19_QB) cell11t
+XA20 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A20_Q A20_QB) cell11t
+XA21 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A21_Q A21_QB) cell11t
+XA22 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A22_Q A22_QB) cell11t
+XA23 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A23_Q A23_QB) cell11t
+XA24 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A24_Q A24_QB) cell11t
+XA25 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A25_Q A25_QB) cell11t
+XA26 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A26_Q A26_QB) cell11t
+XA27 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A27_Q A27_QB) cell11t
+XA28 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A28_Q A28_QB) cell11t
+XA29 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A29_Q A29_QB) cell11t
+XA30 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A30_Q A30_QB) cell11t
+XA31 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A31_Q A31_QB) cell11t
+XA32 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A32_Q A32_QB) cell11t
+XA33 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A33_Q A33_QB) cell11t
+XA34 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A34_Q A34_QB) cell11t
+XA35 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A35_Q A35_QB) cell11t
+XA36 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A36_Q A36_QB) cell11t
+XA37 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A37_Q A37_QB) cell11t
+XA38 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A38_Q A38_QB) cell11t
+XA39 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A39_Q A39_QB) cell11t
+XA40 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A40_Q A40_QB) cell11t
+XA41 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A41_Q A41_QB) cell11t
+XA42 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A42_Q A42_QB) cell11t
+XA43 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A43_Q A43_QB) cell11t
+XA44 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A44_Q A44_QB) cell11t
+XA45 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A45_Q A45_QB) cell11t
+XA46 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A46_Q A46_QB) cell11t
+XA47 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A47_Q A47_QB) cell11t
+XA48 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A48_Q A48_QB) cell11t
+XA49 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A49_Q A49_QB) cell11t
+XA50 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A50_Q A50_QB) cell11t
+XA51 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A51_Q A51_QB) cell11t
+XA52 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A52_Q A52_QB) cell11t
+XA53 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A53_Q A53_QB) cell11t
+XA54 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A54_Q A54_QB) cell11t
+XA55 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A55_Q A55_QB) cell11t
+XA56 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A56_Q A56_QB) cell11t
+XA57 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A57_Q A57_QB) cell11t
+XA58 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A58_Q A58_QB) cell11t
+XA59 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A59_Q A59_QB) cell11t
+XA60 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A60_Q A60_QB) cell11t
+XA61 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A61_Q A61_QB) cell11t
+XA62 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A62_Q A62_QB) cell11t
+XA63 (VDD 0 LaA VDD VDD VDD LbA VDD SL1 0 0 0 0 0 A63_Q A63_QB) cell11t
+MPP_LaB (LaB PRE VDD VDD) g45p1svt w=480n l=45n nf=1 as=67.2f ad=67.2f ps=1.24u pd=1.24u sa=140n sb=140n sd=160n
+C_LaB (LaB 0) capacitor c=6e-15
+MPS_LaB (LaB_s LaB VDD VDD) g45p1svt w=240n l=45n nf=1 as=33.6f ad=33.6f ps=760n pd=760n sa=140n sb=140n sd=160n
+MNS_LaB (LaB_s LaB 0 0) g45n1svt w=120n l=45n nf=1 as=16.8f ad=16.8f ps=520n pd=520n sa=140n sb=140n sd=160n
+C_LaB_s (LaB_s 0) capacitor c=2f
+MPP_LbB (LbB PRE VDD VDD) g45p1svt w=480n l=45n nf=1 as=67.2f ad=67.2f ps=1.24u pd=1.24u sa=140n sb=140n sd=160n
+C_LbB (LbB 0) capacitor c=6e-15
+MPS_LbB (LbB_s LbB VDD VDD) g45p1svt w=240n l=45n nf=1 as=33.6f ad=33.6f ps=760n pd=760n sa=140n sb=140n sd=160n
+MNS_LbB (LbB_s LbB 0 0) g45n1svt w=120n l=45n nf=1 as=16.8f ad=16.8f ps=520n pd=520n sa=140n sb=140n sd=160n
+C_LbB_s (LbB_s 0) capacitor c=2f
+XB0 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B0_Q B0_QB) cell11t
+XB1 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B1_Q B1_QB) cell11t
+XB2 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B2_Q B2_QB) cell11t
+XB3 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B3_Q B3_QB) cell11t
+XB4 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B4_Q B4_QB) cell11t
+XB5 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B5_Q B5_QB) cell11t
+XB6 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B6_Q B6_QB) cell11t
+XB7 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B7_Q B7_QB) cell11t
+XB8 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B8_Q B8_QB) cell11t
+XB9 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B9_Q B9_QB) cell11t
+XB10 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B10_Q B10_QB) cell11t
+XB11 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B11_Q B11_QB) cell11t
+XB12 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B12_Q B12_QB) cell11t
+XB13 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B13_Q B13_QB) cell11t
+XB14 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B14_Q B14_QB) cell11t
+XB15 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B15_Q B15_QB) cell11t
+XB16 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B16_Q B16_QB) cell11t
+XB17 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B17_Q B17_QB) cell11t
+XB18 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B18_Q B18_QB) cell11t
+XB19 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B19_Q B19_QB) cell11t
+XB20 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B20_Q B20_QB) cell11t
+XB21 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B21_Q B21_QB) cell11t
+XB22 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B22_Q B22_QB) cell11t
+XB23 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B23_Q B23_QB) cell11t
+XB24 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B24_Q B24_QB) cell11t
+XB25 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B25_Q B25_QB) cell11t
+XB26 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B26_Q B26_QB) cell11t
+XB27 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B27_Q B27_QB) cell11t
+XB28 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B28_Q B28_QB) cell11t
+XB29 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B29_Q B29_QB) cell11t
+XB30 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B30_Q B30_QB) cell11t
+XB31 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B31_Q B31_QB) cell11t
+XB32 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B32_Q B32_QB) cell11t
+XB33 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B33_Q B33_QB) cell11t
+XB34 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B34_Q B34_QB) cell11t
+XB35 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B35_Q B35_QB) cell11t
+XB36 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B36_Q B36_QB) cell11t
+XB37 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B37_Q B37_QB) cell11t
+XB38 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B38_Q B38_QB) cell11t
+XB39 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B39_Q B39_QB) cell11t
+XB40 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B40_Q B40_QB) cell11t
+XB41 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B41_Q B41_QB) cell11t
+XB42 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B42_Q B42_QB) cell11t
+XB43 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B43_Q B43_QB) cell11t
+XB44 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B44_Q B44_QB) cell11t
+XB45 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B45_Q B45_QB) cell11t
+XB46 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B46_Q B46_QB) cell11t
+XB47 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B47_Q B47_QB) cell11t
+XB48 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B48_Q B48_QB) cell11t
+XB49 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B49_Q B49_QB) cell11t
+XB50 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B50_Q B50_QB) cell11t
+XB51 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B51_Q B51_QB) cell11t
+XB52 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B52_Q B52_QB) cell11t
+XB53 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B53_Q B53_QB) cell11t
+XB54 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B54_Q B54_QB) cell11t
+XB55 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B55_Q B55_QB) cell11t
+XB56 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B56_Q B56_QB) cell11t
+XB57 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B57_Q B57_QB) cell11t
+XB58 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B58_Q B58_QB) cell11t
+XB59 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B59_Q B59_QB) cell11t
+XB60 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B60_Q B60_QB) cell11t
+XB61 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B61_Q B61_QB) cell11t
+XB62 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B62_Q B62_QB) cell11t
+XB63 (VDD 0 LaB VDD VDD VDD LbB VDD SL1 0 0 0 0 0 B63_Q B63_QB) cell11t
+MPP_LaC (LaC PRE VDD VDD) g45p1svt w=480n l=45n nf=1 as=67.2f ad=67.2f ps=1.24u pd=1.24u sa=140n sb=140n sd=160n
+C_LaC (LaC 0) capacitor c=6e-15
+MPS_LaC (LaC_s LaC VDD VDD) g45p1svt w=240n l=45n nf=1 as=33.6f ad=33.6f ps=760n pd=760n sa=140n sb=140n sd=160n
+MNS_LaC (LaC_s LaC 0 0) g45n1svt w=120n l=45n nf=1 as=16.8f ad=16.8f ps=520n pd=520n sa=140n sb=140n sd=160n
+C_LaC_s (LaC_s 0) capacitor c=2f
+MPP_LbC (LbC PRE VDD VDD) g45p1svt w=480n l=45n nf=1 as=67.2f ad=67.2f ps=1.24u pd=1.24u sa=140n sb=140n sd=160n
+C_LbC (LbC 0) capacitor c=6e-15
+MPS_LbC (LbC_s LbC VDD VDD) g45p1svt w=240n l=45n nf=1 as=33.6f ad=33.6f ps=760n pd=760n sa=140n sb=140n sd=160n
+MNS_LbC (LbC_s LbC 0 0) g45n1svt w=120n l=45n nf=1 as=16.8f ad=16.8f ps=520n pd=520n sa=140n sb=140n sd=160n
+C_LbC_s (LbC_s 0) capacitor c=2f
+XC0 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C0_Q C0_QB) cell11t
+XC1 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C1_Q C1_QB) cell11t
+XC2 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C2_Q C2_QB) cell11t
+XC3 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C3_Q C3_QB) cell11t
+XC4 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C4_Q C4_QB) cell11t
+XC5 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C5_Q C5_QB) cell11t
+XC6 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C6_Q C6_QB) cell11t
+XC7 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C7_Q C7_QB) cell11t
+XC8 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C8_Q C8_QB) cell11t
+XC9 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C9_Q C9_QB) cell11t
+XC10 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C10_Q C10_QB) cell11t
+XC11 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C11_Q C11_QB) cell11t
+XC12 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C12_Q C12_QB) cell11t
+XC13 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C13_Q C13_QB) cell11t
+XC14 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C14_Q C14_QB) cell11t
+XC15 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C15_Q C15_QB) cell11t
+XC16 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C16_Q C16_QB) cell11t
+XC17 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C17_Q C17_QB) cell11t
+XC18 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C18_Q C18_QB) cell11t
+XC19 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C19_Q C19_QB) cell11t
+XC20 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C20_Q C20_QB) cell11t
+XC21 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C21_Q C21_QB) cell11t
+XC22 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C22_Q C22_QB) cell11t
+XC23 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C23_Q C23_QB) cell11t
+XC24 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C24_Q C24_QB) cell11t
+XC25 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C25_Q C25_QB) cell11t
+XC26 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C26_Q C26_QB) cell11t
+XC27 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C27_Q C27_QB) cell11t
+XC28 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C28_Q C28_QB) cell11t
+XC29 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C29_Q C29_QB) cell11t
+XC30 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C30_Q C30_QB) cell11t
+XC31 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C31_Q C31_QB) cell11t
+XC32 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C32_Q C32_QB) cell11t
+XC33 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C33_Q C33_QB) cell11t
+XC34 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C34_Q C34_QB) cell11t
+XC35 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C35_Q C35_QB) cell11t
+XC36 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C36_Q C36_QB) cell11t
+XC37 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C37_Q C37_QB) cell11t
+XC38 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C38_Q C38_QB) cell11t
+XC39 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C39_Q C39_QB) cell11t
+XC40 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C40_Q C40_QB) cell11t
+XC41 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C41_Q C41_QB) cell11t
+XC42 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C42_Q C42_QB) cell11t
+XC43 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C43_Q C43_QB) cell11t
+XC44 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C44_Q C44_QB) cell11t
+XC45 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C45_Q C45_QB) cell11t
+XC46 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C46_Q C46_QB) cell11t
+XC47 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C47_Q C47_QB) cell11t
+XC48 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C48_Q C48_QB) cell11t
+XC49 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C49_Q C49_QB) cell11t
+XC50 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C50_Q C50_QB) cell11t
+XC51 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C51_Q C51_QB) cell11t
+XC52 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C52_Q C52_QB) cell11t
+XC53 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C53_Q C53_QB) cell11t
+XC54 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C54_Q C54_QB) cell11t
+XC55 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C55_Q C55_QB) cell11t
+XC56 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C56_Q C56_QB) cell11t
+XC57 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C57_Q C57_QB) cell11t
+XC58 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C58_Q C58_QB) cell11t
+XC59 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C59_Q C59_QB) cell11t
+XC60 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C60_Q C60_QB) cell11t
+XC61 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C61_Q C61_QB) cell11t
+XC62 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C62_Q C62_QB) cell11t
+XC63 (VDD 0 LaC VDD VDD VDD LbC VDD SL1 0 0 0 0 0 C63_Q C63_QB) cell11t
+simulatorOptions options temp=27 tnom=27 gmin=1e-12 reltol=1e-3 vabstol=1e-6 iabstol=1e-12
+nodeset A0_Q=1.1 A0_QB=0 \
+    A1_Q=0 A1_QB=1.1 \
+    A2_Q=0 A2_QB=1.1 \
+    A3_Q=0 A3_QB=1.1 \
+    A4_Q=0 A4_QB=1.1 \
+    A5_Q=0 A5_QB=1.1 \
+    A6_Q=0 A6_QB=1.1 \
+    A7_Q=0 A7_QB=1.1 \
+    A8_Q=0 A8_QB=1.1 \
+    A9_Q=0 A9_QB=1.1 \
+    A10_Q=0 A10_QB=1.1 \
+    A11_Q=0 A11_QB=1.1 \
+    A12_Q=0 A12_QB=1.1 \
+    A13_Q=0 A13_QB=1.1 \
+    A14_Q=0 A14_QB=1.1 \
+    A15_Q=0 A15_QB=1.1 \
+    A16_Q=0 A16_QB=1.1 \
+    A17_Q=0 A17_QB=1.1 \
+    A18_Q=0 A18_QB=1.1 \
+    A19_Q=0 A19_QB=1.1 \
+    A20_Q=0 A20_QB=1.1 \
+    A21_Q=0 A21_QB=1.1 \
+    A22_Q=0 A22_QB=1.1 \
+    A23_Q=0 A23_QB=1.1 \
+    A24_Q=0 A24_QB=1.1 \
+    A25_Q=0 A25_QB=1.1 \
+    A26_Q=0 A26_QB=1.1 \
+    A27_Q=0 A27_QB=1.1 \
+    A28_Q=0 A28_QB=1.1 \
+    A29_Q=0 A29_QB=1.1 \
+    A30_Q=0 A30_QB=1.1 \
+    A31_Q=0 A31_QB=1.1 \
+    A32_Q=0 A32_QB=1.1 \
+    A33_Q=0 A33_QB=1.1 \
+    A34_Q=0 A34_QB=1.1 \
+    A35_Q=0 A35_QB=1.1 \
+    A36_Q=0 A36_QB=1.1 \
+    A37_Q=0 A37_QB=1.1 \
+    A38_Q=0 A38_QB=1.1 \
+    A39_Q=0 A39_QB=1.1 \
+    A40_Q=0 A40_QB=1.1 \
+    A41_Q=0 A41_QB=1.1 \
+    A42_Q=0 A42_QB=1.1 \
+    A43_Q=0 A43_QB=1.1 \
+    A44_Q=0 A44_QB=1.1 \
+    A45_Q=0 A45_QB=1.1 \
+    A46_Q=0 A46_QB=1.1 \
+    A47_Q=0 A47_QB=1.1 \
+    A48_Q=0 A48_QB=1.1 \
+    A49_Q=0 A49_QB=1.1 \
+    A50_Q=0 A50_QB=1.1 \
+    A51_Q=0 A51_QB=1.1 \
+    A52_Q=0 A52_QB=1.1 \
+    A53_Q=0 A53_QB=1.1 \
+    A54_Q=0 A54_QB=1.1 \
+    A55_Q=0 A55_QB=1.1 \
+    A56_Q=0 A56_QB=1.1 \
+    A57_Q=0 A57_QB=1.1 \
+    A58_Q=0 A58_QB=1.1 \
+    A59_Q=0 A59_QB=1.1 \
+    A60_Q=0 A60_QB=1.1 \
+    A61_Q=0 A61_QB=1.1 \
+    A62_Q=0 A62_QB=1.1 \
+    A63_Q=0 A63_QB=1.1 \
+    B0_Q=1.1 B0_QB=0 \
+    B1_Q=1.1 B1_QB=0 \
+    B2_Q=1.1 B2_QB=0 \
+    B3_Q=1.1 B3_QB=0 \
+    B4_Q=1.1 B4_QB=0 \
+    B5_Q=1.1 B5_QB=0 \
+    B6_Q=1.1 B6_QB=0 \
+    B7_Q=1.1 B7_QB=0 \
+    B8_Q=1.1 B8_QB=0 \
+    B9_Q=1.1 B9_QB=0 \
+    B10_Q=1.1 B10_QB=0 \
+    B11_Q=1.1 B11_QB=0 \
+    B12_Q=1.1 B12_QB=0 \
+    B13_Q=1.1 B13_QB=0 \
+    B14_Q=1.1 B14_QB=0 \
+    B15_Q=1.1 B15_QB=0 \
+    B16_Q=1.1 B16_QB=0 \
+    B17_Q=1.1 B17_QB=0 \
+    B18_Q=1.1 B18_QB=0 \
+    B19_Q=1.1 B19_QB=0 \
+    B20_Q=1.1 B20_QB=0 \
+    B21_Q=1.1 B21_QB=0 \
+    B22_Q=1.1 B22_QB=0 \
+    B23_Q=1.1 B23_QB=0 \
+    B24_Q=1.1 B24_QB=0 \
+    B25_Q=1.1 B25_QB=0 \
+    B26_Q=1.1 B26_QB=0 \
+    B27_Q=1.1 B27_QB=0 \
+    B28_Q=1.1 B28_QB=0 \
+    B29_Q=1.1 B29_QB=0 \
+    B30_Q=1.1 B30_QB=0 \
+    B31_Q=1.1 B31_QB=0 \
+    B32_Q=1.1 B32_QB=0 \
+    B33_Q=1.1 B33_QB=0 \
+    B34_Q=1.1 B34_QB=0 \
+    B35_Q=1.1 B35_QB=0 \
+    B36_Q=1.1 B36_QB=0 \
+    B37_Q=1.1 B37_QB=0 \
+    B38_Q=1.1 B38_QB=0 \
+    B39_Q=1.1 B39_QB=0 \
+    B40_Q=1.1 B40_QB=0 \
+    B41_Q=1.1 B41_QB=0 \
+    B42_Q=1.1 B42_QB=0 \
+    B43_Q=1.1 B43_QB=0 \
+    B44_Q=1.1 B44_QB=0 \
+    B45_Q=1.1 B45_QB=0 \
+    B46_Q=1.1 B46_QB=0 \
+    B47_Q=1.1 B47_QB=0 \
+    B48_Q=1.1 B48_QB=0 \
+    B49_Q=1.1 B49_QB=0 \
+    B50_Q=1.1 B50_QB=0 \
+    B51_Q=1.1 B51_QB=0 \
+    B52_Q=1.1 B52_QB=0 \
+    B53_Q=1.1 B53_QB=0 \
+    B54_Q=1.1 B54_QB=0 \
+    B55_Q=1.1 B55_QB=0 \
+    B56_Q=1.1 B56_QB=0 \
+    B57_Q=1.1 B57_QB=0 \
+    B58_Q=1.1 B58_QB=0 \
+    B59_Q=1.1 B59_QB=0 \
+    B60_Q=1.1 B60_QB=0 \
+    B61_Q=1.1 B61_QB=0 \
+    B62_Q=1.1 B62_QB=0 \
+    B63_Q=0 B63_QB=1.1 \
+    C0_Q=1.1 C0_QB=0 \
+    C1_Q=1.1 C1_QB=0 \
+    C2_Q=1.1 C2_QB=0 \
+    C3_Q=1.1 C3_QB=0 \
+    C4_Q=1.1 C4_QB=0 \
+    C5_Q=1.1 C5_QB=0 \
+    C6_Q=1.1 C6_QB=0 \
+    C7_Q=1.1 C7_QB=0 \
+    C8_Q=1.1 C8_QB=0 \
+    C9_Q=1.1 C9_QB=0 \
+    C10_Q=1.1 C10_QB=0 \
+    C11_Q=1.1 C11_QB=0 \
+    C12_Q=1.1 C12_QB=0 \
+    C13_Q=1.1 C13_QB=0 \
+    C14_Q=1.1 C14_QB=0 \
+    C15_Q=1.1 C15_QB=0 \
+    C16_Q=1.1 C16_QB=0 \
+    C17_Q=1.1 C17_QB=0 \
+    C18_Q=1.1 C18_QB=0 \
+    C19_Q=1.1 C19_QB=0 \
+    C20_Q=1.1 C20_QB=0 \
+    C21_Q=1.1 C21_QB=0 \
+    C22_Q=1.1 C22_QB=0 \
+    C23_Q=1.1 C23_QB=0 \
+    C24_Q=1.1 C24_QB=0 \
+    C25_Q=1.1 C25_QB=0 \
+    C26_Q=1.1 C26_QB=0 \
+    C27_Q=1.1 C27_QB=0 \
+    C28_Q=1.1 C28_QB=0 \
+    C29_Q=1.1 C29_QB=0 \
+    C30_Q=1.1 C30_QB=0 \
+    C31_Q=1.1 C31_QB=0 \
+    C32_Q=1.1 C32_QB=0 \
+    C33_Q=1.1 C33_QB=0 \
+    C34_Q=1.1 C34_QB=0 \
+    C35_Q=1.1 C35_QB=0 \
+    C36_Q=1.1 C36_QB=0 \
+    C37_Q=1.1 C37_QB=0 \
+    C38_Q=1.1 C38_QB=0 \
+    C39_Q=1.1 C39_QB=0 \
+    C40_Q=1.1 C40_QB=0 \
+    C41_Q=1.1 C41_QB=0 \
+    C42_Q=1.1 C42_QB=0 \
+    C43_Q=1.1 C43_QB=0 \
+    C44_Q=1.1 C44_QB=0 \
+    C45_Q=1.1 C45_QB=0 \
+    C46_Q=1.1 C46_QB=0 \
+    C47_Q=1.1 C47_QB=0 \
+    C48_Q=1.1 C48_QB=0 \
+    C49_Q=1.1 C49_QB=0 \
+    C50_Q=1.1 C50_QB=0 \
+    C51_Q=1.1 C51_QB=0 \
+    C52_Q=1.1 C52_QB=0 \
+    C53_Q=1.1 C53_QB=0 \
+    C54_Q=1.1 C54_QB=0 \
+    C55_Q=1.1 C55_QB=0 \
+    C56_Q=1.1 C56_QB=0 \
+    C57_Q=1.1 C57_QB=0 \
+    C58_Q=1.1 C58_QB=0 \
+    C59_Q=1.1 C59_QB=0 \
+    C60_Q=1.1 C60_QB=0 \
+    C61_Q=1.1 C61_QB=0 \
+    C62_Q=1.1 C62_QB=0 \
+    C63_Q=1.1 C63_QB=0
+mc1 montecarlo numruns=125 seed=100 variations=all savefamilyplots=yes {
+    tran tran stop=5.000000e-09 maxstep=5.000000e-11 errpreset=conservative strobeperiod=50p
+}
+save PRE \
+    SL1 \
+    LaA \
+    LaA_s \
+    LbA \
+    LbA_s \
+    A0_Q \
+    A1_Q \
+    A2_Q \
+    A3_Q \
+    A4_Q \
+    A5_Q \
+    A6_Q \
+    A7_Q \
+    A8_Q \
+    A9_Q \
+    A10_Q \
+    A11_Q \
+    A12_Q \
+    A13_Q \
+    A14_Q \
+    A15_Q \
+    A16_Q \
+    A17_Q \
+    A18_Q \
+    A19_Q \
+    A20_Q \
+    A21_Q \
+    A22_Q \
+    A23_Q \
+    A24_Q \
+    A25_Q \
+    A26_Q \
+    A27_Q \
+    A28_Q \
+    A29_Q \
+    A30_Q \
+    A31_Q \
+    A32_Q \
+    A33_Q \
+    A34_Q \
+    A35_Q \
+    A36_Q \
+    A37_Q \
+    A38_Q \
+    A39_Q \
+    A40_Q \
+    A41_Q \
+    A42_Q \
+    A43_Q \
+    A44_Q \
+    A45_Q \
+    A46_Q \
+    A47_Q \
+    A48_Q \
+    A49_Q \
+    A50_Q \
+    A51_Q \
+    A52_Q \
+    A53_Q \
+    A54_Q \
+    A55_Q \
+    A56_Q \
+    A57_Q \
+    A58_Q \
+    A59_Q \
+    A60_Q \
+    A61_Q \
+    A62_Q \
+    A63_Q \
+    LaB \
+    LaB_s \
+    LbB \
+    LbB_s \
+    B0_Q \
+    B1_Q \
+    B2_Q \
+    B3_Q \
+    B4_Q \
+    B5_Q \
+    B6_Q \
+    B7_Q \
+    B8_Q \
+    B9_Q \
+    B10_Q \
+    B11_Q \
+    B12_Q \
+    B13_Q \
+    B14_Q \
+    B15_Q \
+    B16_Q \
+    B17_Q \
+    B18_Q \
+    B19_Q \
+    B20_Q \
+    B21_Q \
+    B22_Q \
+    B23_Q \
+    B24_Q \
+    B25_Q \
+    B26_Q \
+    B27_Q \
+    B28_Q \
+    B29_Q \
+    B30_Q \
+    B31_Q \
+    B32_Q \
+    B33_Q \
+    B34_Q \
+    B35_Q \
+    B36_Q \
+    B37_Q \
+    B38_Q \
+    B39_Q \
+    B40_Q \
+    B41_Q \
+    B42_Q \
+    B43_Q \
+    B44_Q \
+    B45_Q \
+    B46_Q \
+    B47_Q \
+    B48_Q \
+    B49_Q \
+    B50_Q \
+    B51_Q \
+    B52_Q \
+    B53_Q \
+    B54_Q \
+    B55_Q \
+    B56_Q \
+    B57_Q \
+    B58_Q \
+    B59_Q \
+    B60_Q \
+    B61_Q \
+    B62_Q \
+    B63_Q \
+    LaC \
+    LaC_s \
+    LbC \
+    LbC_s \
+    C0_Q \
+    C1_Q \
+    C2_Q \
+    C3_Q \
+    C4_Q \
+    C5_Q \
+    C6_Q \
+    C7_Q \
+    C8_Q \
+    C9_Q \
+    C10_Q \
+    C11_Q \
+    C12_Q \
+    C13_Q \
+    C14_Q \
+    C15_Q \
+    C16_Q \
+    C17_Q \
+    C18_Q \
+    C19_Q \
+    C20_Q \
+    C21_Q \
+    C22_Q \
+    C23_Q \
+    C24_Q \
+    C25_Q \
+    C26_Q \
+    C27_Q \
+    C28_Q \
+    C29_Q \
+    C30_Q \
+    C31_Q \
+    C32_Q \
+    C33_Q \
+    C34_Q \
+    C35_Q \
+    C36_Q \
+    C37_Q \
+    C38_Q \
+    C39_Q \
+    C40_Q \
+    C41_Q \
+    C42_Q \
+    C43_Q \
+    C44_Q \
+    C45_Q \
+    C46_Q \
+    C47_Q \
+    C48_Q \
+    C49_Q \
+    C50_Q \
+    C51_Q \
+    C52_Q \
+    C53_Q \
+    C54_Q \
+    C55_Q \
+    C56_Q \
+    C57_Q \
+    C58_Q \
+    C59_Q \
+    C60_Q \
+    C61_Q \
+    C62_Q \
+    C63_Q
+saveOptions options save=selected

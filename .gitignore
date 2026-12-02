@@ -1,0 +1,51 @@
+# Raw simulation runs and logs written by the scripts (can reach several GB)
+# sim/<bench>/ holds generated tb.scs + run_*/ output; only sim/virtuoso_tb/ (stimulus for the Maestro setups) is kept.
+sim/*
+!sim/.keep
+!sim/virtuoso_tb/
+logs/*
+!logs/.keep
+logs_*/
+
+# Netlists regenerated with a timestamp by scripts/10_array_netlist.sh (the kept ones are netlist/00_cell11t.scs and 10_array64x64.scs)
+netlist/*_[0-9]*_[0-9]*.scs
+
+# Maestro run data created when a testbench is simulated (the setup files active.state / maestro.sdb are kept)
+cadlib/**/maestro/history/
+cadlib/**/maestro/results/
+.oalib
+
+# Spectre / Virtuoso / Maestro run output
+*.psf
+psf/
+*.log
+*.out
+*.raw
+*.ade_stat
+.cadence/
+cds.lib.bak
+*.cdslck
+*.cdslck.*
+.tmpADEDir*/
+simulation/
+libInit.il
+.cdsenv
+.cdsinit
+cds.log*
+CDS.log*
+si.env
+*.oa-
+*.oa.cdslck*
+*.oa%
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+*.swp
+*~

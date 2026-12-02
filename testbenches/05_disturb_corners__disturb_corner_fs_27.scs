@@ -1,0 +1,73 @@
+// bench disturb_corner_fs_27   VDD=1.1 V  section=fs  T=27 C
+// cell11t from sch.oa md5 879043b113913b4aca5b037025c87889
+simulator lang=spectre
+include "<PDK_DIR>/models/spectre/gpdk045.scs" section=fs
+include "<PROJ_ROOT>/netlist/00_cell11t.scs"
+V_VDD (VDD 0) vsource dc=1.1 type=dc
+V_BL0 (BL0 0) vsource dc=0 type=dc
+V_WL0 (wl0 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.6 6.000000e-09 0.6 6.020000e-09 0 ]
+Xr0 (VDD 0 BL0 VDD VDD VDD VDD VDD wl0 0 0 0 0 0 r0_Q r0_QB) cell11t
+V_WL1 (wl1 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.625 6.000000e-09 0.625 6.020000e-09 0 ]
+Xr1 (VDD 0 BL0 VDD VDD VDD VDD VDD wl1 0 0 0 0 0 r1_Q r1_QB) cell11t
+V_WL2 (wl2 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.65 6.000000e-09 0.65 6.020000e-09 0 ]
+Xr2 (VDD 0 BL0 VDD VDD VDD VDD VDD wl2 0 0 0 0 0 r2_Q r2_QB) cell11t
+V_WL3 (wl3 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.675 6.000000e-09 0.675 6.020000e-09 0 ]
+Xr3 (VDD 0 BL0 VDD VDD VDD VDD VDD wl3 0 0 0 0 0 r3_Q r3_QB) cell11t
+V_WL4 (wl4 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.7 6.000000e-09 0.7 6.020000e-09 0 ]
+Xr4 (VDD 0 BL0 VDD VDD VDD VDD VDD wl4 0 0 0 0 0 r4_Q r4_QB) cell11t
+V_WL5 (wl5 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.725 6.000000e-09 0.725 6.020000e-09 0 ]
+Xr5 (VDD 0 BL0 VDD VDD VDD VDD VDD wl5 0 0 0 0 0 r5_Q r5_QB) cell11t
+V_WL6 (wl6 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.75 6.000000e-09 0.75 6.020000e-09 0 ]
+Xr6 (VDD 0 BL0 VDD VDD VDD VDD VDD wl6 0 0 0 0 0 r6_Q r6_QB) cell11t
+V_WL7 (wl7 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.775 6.000000e-09 0.775 6.020000e-09 0 ]
+Xr7 (VDD 0 BL0 VDD VDD VDD VDD VDD wl7 0 0 0 0 0 r7_Q r7_QB) cell11t
+V_WL8 (wl8 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.8 6.000000e-09 0.8 6.020000e-09 0 ]
+Xr8 (VDD 0 BL0 VDD VDD VDD VDD VDD wl8 0 0 0 0 0 r8_Q r8_QB) cell11t
+V_WL9 (wl9 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.825 6.000000e-09 0.825 6.020000e-09 0 ]
+Xr9 (VDD 0 BL0 VDD VDD VDD VDD VDD wl9 0 0 0 0 0 r9_Q r9_QB) cell11t
+V_WL10 (wl10 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.85 6.000000e-09 0.85 6.020000e-09 0 ]
+Xr10 (VDD 0 BL0 VDD VDD VDD VDD VDD wl10 0 0 0 0 0 r10_Q r10_QB) cell11t
+V_WL11 (wl11 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.875 6.000000e-09 0.875 6.020000e-09 0 ]
+Xr11 (VDD 0 BL0 VDD VDD VDD VDD VDD wl11 0 0 0 0 0 r11_Q r11_QB) cell11t
+V_WL12 (wl12 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.9 6.000000e-09 0.9 6.020000e-09 0 ]
+Xr12 (VDD 0 BL0 VDD VDD VDD VDD VDD wl12 0 0 0 0 0 r12_Q r12_QB) cell11t
+V_WL13 (wl13 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.925 6.000000e-09 0.925 6.020000e-09 0 ]
+Xr13 (VDD 0 BL0 VDD VDD VDD VDD VDD wl13 0 0 0 0 0 r13_Q r13_QB) cell11t
+V_WL14 (wl14 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.95 6.000000e-09 0.95 6.020000e-09 0 ]
+Xr14 (VDD 0 BL0 VDD VDD VDD VDD VDD wl14 0 0 0 0 0 r14_Q r14_QB) cell11t
+V_WL15 (wl15 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 0.975 6.000000e-09 0.975 6.020000e-09 0 ]
+Xr15 (VDD 0 BL0 VDD VDD VDD VDD VDD wl15 0 0 0 0 0 r15_Q r15_QB) cell11t
+V_WL16 (wl16 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 1 6.000000e-09 1 6.020000e-09 0 ]
+Xr16 (VDD 0 BL0 VDD VDD VDD VDD VDD wl16 0 0 0 0 0 r16_Q r16_QB) cell11t
+V_WL17 (wl17 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 1.025 6.000000e-09 1.025 6.020000e-09 0 ]
+Xr17 (VDD 0 BL0 VDD VDD VDD VDD VDD wl17 0 0 0 0 0 r17_Q r17_QB) cell11t
+V_WL18 (wl18 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 1.05 6.000000e-09 1.05 6.020000e-09 0 ]
+Xr18 (VDD 0 BL0 VDD VDD VDD VDD VDD wl18 0 0 0 0 0 r18_Q r18_QB) cell11t
+V_WL19 (wl19 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 1.075 6.000000e-09 1.075 6.020000e-09 0 ]
+Xr19 (VDD 0 BL0 VDD VDD VDD VDD VDD wl19 0 0 0 0 0 r19_Q r19_QB) cell11t
+V_WL20 (wl20 0) vsource type=pwl wave=[ 0.000000e+00 0 1.000000e-09 0 1.020000e-09 1.1 6.000000e-09 1.1 6.020000e-09 0 ]
+Xr20 (VDD 0 BL0 VDD VDD VDD VDD VDD wl20 0 0 0 0 0 r20_Q r20_QB) cell11t
+simulatorOptions options temp=27 tnom=27 gmin=1e-12 reltol=1e-3 vabstol=1e-6 iabstol=1e-12
+nodeset r0_Q=1.1 r0_QB=0 \
+    r1_Q=1.1 r1_QB=0 \
+    r2_Q=1.1 r2_QB=0 \
+    r3_Q=1.1 r3_QB=0 \
+    r4_Q=1.1 r4_QB=0 \
+    r5_Q=1.1 r5_QB=0 \
+    r6_Q=1.1 r6_QB=0 \
+    r7_Q=1.1 r7_QB=0 \
+    r8_Q=1.1 r8_QB=0 \
+    r9_Q=1.1 r9_QB=0 \
+    r10_Q=1.1 r10_QB=0 \
+    r11_Q=1.1 r11_QB=0 \
+    r12_Q=1.1 r12_QB=0 \
+    r13_Q=1.1 r13_QB=0 \
+    r14_Q=1.1 r14_QB=0 \
+    r15_Q=1.1 r15_QB=0 \
+    r16_Q=1.1 r16_QB=0 \
+    r17_Q=1.1 r17_QB=0 \
+    r18_Q=1.1 r18_QB=0 \
+    r19_Q=1.1 r19_QB=0 \
+    r20_Q=1.1 r20_QB=0
+tran tran stop=7.500000e-09 maxstep=2.000000e-11 errpreset=conservative
+saveOptions options save=allpub
